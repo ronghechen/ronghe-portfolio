@@ -1,0 +1,18 @@
+.revenue-leak {
+  width: 100%;
+  height: 400px;
+  position: relative;
+  background: transparent;
+  pointer-events: none;
+}
+
+.revenue-leak canvas {
+  display: block;
+  outline: none;
+}
+
+@media (max-width: 768px) {
+  .revenue-leak {
+    height: 320px;
+  }
+}

@@ -220,24 +220,6 @@ body {
   background: transparent !important;
 }
 
-/* Make the hero transparent */
-.page-header.video-hero {
-  background: transparent !important;
-  background-image: none !important;
-}
-
-/* Remove old image background */
-.video-hero .page-header-image {
-  background: transparent !important;
-  background-image: none !important;
-}
-
-/* Remove any remaining overlay */
-.video-hero::before,
-.video-hero::after {
-  background: none !important;
-}
-
 /* Allow the video to show behind the homepage */
 body,
 #root,
@@ -355,4 +337,113 @@ body,
   color: #ffffff !important;
 
   box-shadow: 0 0 16px rgba(255, 190, 255, 0.25);
+}
+
+/* Compact secondary page headers */
+.page-header.page-header-small.video-hero {
+  height: 30vh !important;
+  min-height: 220px !important;
+  max-height: 320px !important;
+  padding: 0 !important;
+  margin-bottom: 0 !important;
+
+  .content-center {
+    top: 55%;
+    margin-top: 0;
+    padding: 0 20px;
+  }
+
+  h3 {
+    margin: 0;
+  }
+
+  .header-subtitle {
+    position: static;
+    margin: 12px auto 0;
+    font-weight: 400;
+    font-size: 1rem;
+    line-height: 1.5;
+    max-width: 650px;
+    opacity: 0.85;
+  }
+}
+
+/* Reduce whitespace below secondary headers */
+.page-header.page-header-small.video-hero + .section {
+  padding-top: 24px !important;
+}
+
+/* Mobile headers */
+@media (max-width: 767px) {
+  .page-header.page-header-small.video-hero {
+    height: 25vh !important;
+    min-height: 190px !important;
+    max-height: 240px !important;
+
+    h3 {
+      font-size: 1.65rem;
+    }
+
+    .header-subtitle {
+      font-size: 0.85rem;
+      margin-top: 8px;
+    }
+  }
+
+  .page-header.page-header-small.video-hero + .section {
+    padding-top: 16px !important;
+  }
+}
+
+/* Work and Play page headers */
+.page-header.page-header-small.video-hero.listing-hero {
+  height: 38vh !important;
+  min-height: 280px !important;
+  max-height: 360px !important;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 80px 20px 24px !important;
+  box-sizing: border-box;
+
+  .content-center {
+    position: relative;
+    top: auto;
+    left: auto;
+    transform: none;
+    width: 100%;
+    max-width: 900px;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+  }
+
+  h3 {
+    margin: 0;
+  }
+
+  .header-subtitle {
+    position: static;
+    margin: 20px auto 0;
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.6;
+    opacity: 0.85;
+  }
+}
+
+@media (max-width: 767px) {
+  .page-header.page-header-small.video-hero.listing-hero {
+    height: auto !important;
+    min-height: 240px !important;
+    max-height: none !important;
+    padding: 90px 20px 30px !important;
+
+    .header-subtitle {
+      font-size: 0.9rem;
+      margin-top: 12px;
+    }
+  }
 }

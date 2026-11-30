@@ -23,7 +23,7 @@ function PortfolioHeader() {
   });
   return (
     <>
-        <div className="page-header page-header-small video-hero">
+        <div className="page-header page-header-small video-hero listing-hero">
           <div
             className="page-header-image"
             ref={pageHeader}
@@ -32,7 +32,7 @@ function PortfolioHeader() {
           <div className="content-center">
             <Container>
               <h3>⋆˚࿔ play 𝜗𝜚˚⋆</h3>
-              <p className="category category-absolute"
+              <p className="header-subtitle"
                   style={{marginTop: "100px", fontWeight: 400 }}
               >
                 just for fun.

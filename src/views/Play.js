@@ -39,14 +39,14 @@ function Play() {
         <ProjectsHeader />
         <div className="section section-about-us">
           <Container>
-            <Row>
+            <Row className="align-items-center">
             <Col md="6">
                 <img src={require("assets/img/twr.png")} alt="Travel With Ronghe" className="project-img"/>
                   <div
                     className="image-container"
                   ></div>
                 </Col>
-            <Col className="ml-auto mr-auto text-right" md="6" style={{ marginTop: "100px"}}>
+            <Col className="ml-auto mr-auto text-right" md="6">
                 <h3>travel with ronghe</h3>
                 <h4>front-end dev + content creation</h4>
                 <p>

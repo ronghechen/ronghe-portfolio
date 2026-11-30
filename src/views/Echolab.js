@@ -21,6 +21,7 @@ import WorkflowDiagram from "./index-sections/WorkflowDiagram.js";
 import PainpointImage from "assets/img/painpointpage.png";
 import Painpoints from "assets/img/painpoints.png";
 import DesignProcess from "./index-sections/DesignProcess.js";
+import RevenueLeak from "./RevenueLeak";
 
 function Echolab() {
   const [firstFocus, setFirstFocus] = React.useState(false);
@@ -56,8 +57,14 @@ function Echolab() {
             <p>this reflects a broader industry problem: most customer feedback never makes it into roadmaps, and latency between feedback and action creates a “revenue leak”.</p>
             <p>the goal of this project was to <strong>design a workflow</strong> that connects customer pain points <strong>directly to hypotheses and experiments.</strong></p>
             </Col>
-              <Col className="ml-auto mr-auto text-center" md="6" style={{ marginTop: "-80px"}}>
-              <img src={require("assets/img/revenueleak.png")} alt="Revenue Leak" className="img-fluid revenue-leak-img"/>
+              <Col
+                className="ml-auto mr-auto text-center"
+                md="6"
+                style={{ marginTop: "-80px" }}
+              >
+                <React.Suspense fallback={null}>
+                  <RevenueLeak />
+                </React.Suspense>
               </Col>
             </Row>
             
